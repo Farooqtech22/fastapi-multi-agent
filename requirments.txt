@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+requests==2.32.3
+
+# LangChain + OpenAI
+langchain==0.2.15
+langchain-community==0.2.14
+langchain-openai==0.1.22
+
+# Vector store + loaders
+faiss-cpu==1.8.0.post1
+pypdf==4.3.1
+
+# Templates & static files
+jinja2==3.1.4
